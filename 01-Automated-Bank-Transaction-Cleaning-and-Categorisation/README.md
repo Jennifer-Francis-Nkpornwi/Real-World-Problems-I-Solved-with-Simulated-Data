@@ -182,9 +182,7 @@ A key feature of this approach is that new merchant rules can be added
 to the rules table and applied after refreshing the queries, without
 rewriting the main categorisation logic.
 
-![Figure 2: Merchant categorisation rules table mapping transaction
-description keywords to predefined spending and income
-categories.](screenshots/02-category-rules.png)
+![Figure 2: Merchant categorisation rules table mapping transaction description keywords to predefined spending and income categories.](screenshots/03-category-rules.png)
 
 ### 4.4 Data-quality validation
 
@@ -211,9 +209,7 @@ review.
 The approach deliberately avoided inventing missing dates, amounts,
 account values or other transaction details.
 
-![Figure 3: Automated data-quality validation showing records that
-passed validation and records flagged for missing or invalid
-information.](screenshots/03-data-quality-validation.png)
+![Figure 3: Automated data-quality validation showing records that passed validation and records flagged for missing or invalid information.](screenshots/02-data-quality-validation.png)
 
 ### 4.5 Duplicate identification and handling
 
