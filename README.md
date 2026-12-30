@@ -34,7 +34,7 @@ Each project follows a practical problem-solving process:
 
 **Dataset:** 1,500 synthetic bank and credit card transactions.
 
-[Explore the project](./01-Bank-Transaction-Cleaning-and-Categorisation/)
+[Explore the project](./01-Automated-Bank-Transaction-Cleaning-and-Categorisation/)
 
 ---
 
