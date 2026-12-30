@@ -145,25 +145,25 @@ merchant keywords and their corresponding transaction categories.
 
 Examples of the categorisation rules included:
 
-  Merchant keyword   Category
-  ------------------ ---------------
-  Shoprite           Groceries
-  Walmart            Groceries
-  Uber Eats          Dining Out
-  Uber               Transport
-  Bolt               Transport
-  Shell              Fuel
-  TotalEnergies      Fuel
-  Netflix            Entertainment
-  Amazon             Shopping
-  MTN                Utilities
-  KFC                Dining Out
-  Air Peace          Travel
-  MedPlus Pharmacy   Healthcare
-  School Fees        Education
-  Rent Payment       Housing
-  Salary Payment     Income
-  POS Reversal       Refunds
+| Merchant keyword | Category |
+| --- | --- |
+| Shoprite | Groceries |
+| Walmart | Groceries |
+| Uber Eats | Dining Out |
+| Uber | Transport |
+| Bolt | Transport |
+| Shell | Fuel |
+| TotalEnergies | Fuel |
+| Netflix | Entertainment |
+| Amazon | Shopping |
+| MTN | Utilities |
+| KFC | Dining Out |
+| Air Peace | Travel |
+| MedPlus Pharmacy | Healthcare |
+| School Fees | Education |
+| Rent Payment | Housing |
+| Salary Payment | Income |
+| POS Reversal | Refunds |
 
 The categorisation process was designed to identify merchant keywords
 within transaction descriptions rather than depend on exact matches.
@@ -266,23 +266,13 @@ Five new transaction records were appended to the external TXT source to
 test whether the existing workflow could process additional data.
 
   ----------------------------------------------------------------------------
-  Transaction ID Test           Expected        Actual category Result
-                 description    category                        
-  -------------- -------------- --------------- --------------- --------------
-  TXNTEST011     POS/SHOPRITE   Groceries       Groceries       Passed
-                 PORT HARCOURT                                  
-
-  TXNTEST012     SALARY PAYMENT Income          Income          Passed
-
-  TXNTEST013     SHELL SERVICE  Fuel            Fuel            Passed
-                 STATION                                        
-
-  TXNTEST014     WAL MART       Groceries       Groceries       Passed
-                 ONLINE                                         
-
-  TXNTEST015     UNKNOWN        Uncategorized   Uncategorized   Passed
-                 MERCHANT ABUJA                                 
-  ----------------------------------------------------------------------------
+| Transaction ID | Test description | Expected category | Actual category | Result |
+| --- | --- | --- | --- | --- |
+| `TXNTEST011` | POS/SHOPRITE PORT HARCOURT | Groceries | Groceries | Passed |
+| `TXNTEST012` | SALARY PAYMENT | Income | Income | Passed |
+| `TXNTEST013` | SHELL SERVICE STATION | Fuel | Fuel | Passed |
+| `TXNTEST014` | WAL MART ONLINE | Groceries | Groceries | Passed |
+| `TXNTEST015` | UNKNOWN MERCHANT ABUJA | Uncategorized | Uncategorized | Passed |
 
 All five records appeared in the final output after refreshing the
 workbook.
@@ -330,15 +320,15 @@ unsupported category.
 Different incomplete or invalid transaction records were introduced to
 test the Data Quality Status column.
 
-  Test case                        Expected validation result   Observed outcome
-  -------------------------------- ---------------------------- ------------------
-  Missing amount                   Missing/Invalid Amount       Flagged
-  Missing currency                 Missing Currency             Flagged
-  Missing transaction ID           Missing Transaction ID       Flagged
-  Invalid DrCr value (`UNKNOWN`)   Missing/Invalid DrCr         Flagged
-  Missing account value            Missing/Invalid Account      Flagged
-  Missing description              Missing Description          Flagged
-  Complete and valid transaction   OK                           Returned OK
+| Test case | Expected validation result | Observed outcome |
+| --- | --- | --- |
+| Missing amount | Missing/Invalid Amount | Flagged |
+| Missing currency | Missing Currency | Flagged |
+| Missing transaction ID | Missing Transaction ID | Flagged |
+| Invalid DrCr value (`UNKNOWN`) | Missing/Invalid DrCr | Flagged |
+| Missing account value | Missing/Invalid Account | Flagged |
+| Missing description | Missing Description | Flagged |
+| Complete and valid transaction | OK | Returned OK |
 
 A combined test containing both an invalid DrCr value and a missing
 transaction ID successfully returned both issues in the same Data
