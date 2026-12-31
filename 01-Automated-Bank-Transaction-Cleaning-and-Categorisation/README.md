@@ -1,12 +1,7 @@
 # Automated Bank Transaction Cleaning and Categorisation Using Excel Power Query
 
-**Project Category:** Real-World Problems Solved with Simulated Data\
 **Project Type:** Data Cleaning and Process Automation\
 **Tools:** Microsoft Excel, Power Query\
-**Dataset:** 1,500 simulated bank and credit card transactions\
-**Project Context:** Simulated freelance assignment inspired by an
-Upwork client brief
-
 ------------------------------------------------------------------------
 
 ## 1. Executive Summary
